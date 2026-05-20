@@ -16,8 +16,6 @@ public class BookingService {
     @Autowired
     private SeatRepository seatRepository;
 
-    @Autowired
-    private PaymentRepository paymentRepository;
 
     @Autowired
     private PassengerRepository passengerRepository;   
