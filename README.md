@@ -70,3 +70,13 @@ ORDER BY total_bookings DESC;
 ### output
 
 <img width="1920" height="1080" alt="Screenshot 2026-05-19 160835" src="https://github.com/user-attachments/assets/e3c5a28d-8ef8-48b0-835b-48e2c8be9d76" />
+
+
+## Command line output
+
+<img width="1920" height="1080" alt="Screenshot 2026-05-20 102326" src="https://github.com/user-attachments/assets/eeedac67-68f3-49ef-a307-6630d2497fe6" />
+
+
+
+<img width="1920" height="1080" alt="Screenshot 2026-05-20 102342" src="https://github.com/user-attachments/assets/10524e84-b688-42b7-8d65-c526a452056d" />
+
