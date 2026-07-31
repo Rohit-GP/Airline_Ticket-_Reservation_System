@@ -8,29 +8,15 @@ Create a system to:
 •	Manage flights and seat inventory 
 
 •	Book/cancel tickets 
-
-•	Handle dynamic pricing 
-
-•	Generate booking reports 
 ## Main Flows
 •	Flight management 
 •	Seat availability tracking 
 •	Ticket booking and cancellation 
-•	Payment simulation 
-•	Reporting 
 ## Business Rules
 •	Each seat can be booked only once per flight 
 
 •	Overbooking is not allowed 
 
-•	Cancellation rules depend on time before flight 
-
-## Constraints
-•	Seat locking during booking 
-
-•	Date/time validation required 
-
-•	Price varies based on demand 
 
 ## Storage
 •	In-memory seat matrix per flight 
